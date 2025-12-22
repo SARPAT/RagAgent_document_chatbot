@@ -56,13 +56,54 @@ https://build.nvidia.com/explore/discover
 
 ## Google Colab Setup
 
-  The notebook securely reads the API key from Google Colab secrets:
+  1.The notebook securely reads the API key from Google Colab secrets:
   ```bash
-  from google.colab import userdata
-  from langchain_nvidia_ai_endpoints import ChatNVIDIA
+     from google.colab import userdata
+     from langchain_nvidia_ai_endpoints import ChatNVIDIA
 
-  ChatNVIDIA.get_available_models(
-  api_key=userdata.get("NVIDIA_API_KEY")  )
+     ChatNVIDIA.get_available_models(
+     api_key=userdata.get("NVIDIA_API_KEY"))
+  ```
+---
+Local Execution
+
+ For local execution, set the environment variable:
+ ```bash
+     export NVIDIA_API_KEY="your_api_key_here"
+```
+---
+Usage:
+ 1. Open the chatbot_RAG.ipynb notebook.
+ 2. Ensure the NVIDIA API key is properly configured.
+ 3. Run all cells to:
+
+    Install dependencies
+
+    Initialize embedding and LLM models
+
+    Launch the Gradio interface 
+ 4. Upload documents or load research papers via arXiv.
+ 5. Interact with the chatbot through the Gradio UI.
+---
+
+Model Used:
+1. Embedding Model: nvidia/nv-embed-v1
+2. LLM: mistralai/mixtral-8x22b-instruct-v0.1
+---
+Dependencies:
+ 1. langchain
+
+ 2. langchain-nvidia-ai-endpoints
+
+ 3. gradio
+
+ 4. faiss-cpu
+
+ 5. pymupdf
+
+ 6. arxiv
+ 
+ 7. rich
 
 
 
