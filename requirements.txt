@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-community
+langchain-nvidia-ai-endpoints
+langchain-text-splitters
+gradio
+rich
+arxiv
+pymupdf
+faiss-cpu
