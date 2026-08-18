@@ -296,7 +296,7 @@ Dependencies:
 - **Features:** User input, chatbot response, and streamed generation.
 
 ## one major deployment fix
-In your original notebook code, convstore was created once at module level:
+In the original notebook code, convstore was created once at module level:
 ```bash
  convstore = default_FAISS()
 ...
